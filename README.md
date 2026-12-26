@@ -1,105 +1,97 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!--   PROFILE README · replace Abdoun1m with your GitHub handle      -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+<!-- Same look as abdelmoughite.me. The images are in ./assets, text is normal Markdown where possible. -->
 
-<div align="center">
-
-<!-- ░░ TYPING BANNER ░░ -->
-<a href="https://github.com/Abdoun1m">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=00E676&center=true&vCenter=true&width=760&lines=root%40abdelmoughite%3A~%24+whoami;Ing%C3%A9nieur+d'%C3%89tat+en+Cybers%C3%A9curit%C3%A9+%C2%B7+OT%2FICS+%E2%88%A9+DevSecOps;cyber-range+builder+%C2%B7+SOC+%C2%B7+secure+architecture;%22never+invent+crypto+%E2%80%94+compose+proven+primitives%22" alt="typing banner" />
+<a href="https://abdelmoughite.me">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+    <img src="./assets/hero.svg" width="100%" alt="Abdelmoughite Naoumi, cybersecurity engineer. OT/ICS security, cloud security, AI-assisted SOC.">
+  </picture>
 </a>
 
-</div>
+I'm a cybersecurity engineer, currently studying at IMT Nord Europe. I build industrial and AWS security labs, attack them, and write up what held and what didn't. I've also used AI to help sort security alerts.
 
-```bash
-┌─[ abdelmoughite ]─[ ~/security ]
-└─$ cat profile.yaml
-```
+<a href="https://abdelmoughite.me"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://abdelmoughite.me/field-notes"><img src="./assets/btn-notes.svg" height="40" alt="Field notes"></a>
+<a href="https://linkedin.com/in/abdelmoughite-naoumi"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 
-```yaml
-identity:   Ingénieur d'État en Cybersécurité (ENSA El Jadida)
-domains:    [ OT/ICS security, SOC & detection, DevSecOps, secure architecture ]
-focus:      industrial cyber-ranges · anomaly detection · Zero Trust IT/OT
-mindset:    rare expertise compounds · depth over reach
-based:      Morocco
-langs:      Arabic (native) · Français (C1) · English (C1)
-```
+<br>
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/section-systems-mobile.svg">
+  <img src="./assets/section-systems.svg" width="100%" alt="01 / Selected systems">
+</picture>
 
-### `> stack --all`
+<a href="https://abdelmoughite.me/field-notes/trusted-fleet">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/system-trusted-fleet-mobile.svg">
+    <img src="./assets/system-trusted-fleet.svg" width="100%" alt="Trusted Fleet: firmware signing on AWS, tested on a real ESP32-S3 board. Read the series.">
+  </picture>
+</a>
 
-**OT / ICS**
-![OPC UA](https://img.shields.io/badge/OPC_UA-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![Modbus](https://img.shields.io/badge/Modbus_TCP-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![OpenPLC](https://img.shields.io/badge/OpenPLC-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![SCADA](https://img.shields.io/badge/SCADA-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![Nozomi](https://img.shields.io/badge/Nozomi_Guardian-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![Purdue](https://img.shields.io/badge/Purdue_Model-1A1A1A?style=flat-square&labelColor=0D0D0D)
+The board's firmware is public: [trusted-fleet-firmware](https://github.com/Abdoun1m/trusted-fleet-firmware). The build is reproducible, so the same commit gives the same bytes.
 
-**SOC / Detection · Network**
-![Splunk](https://img.shields.io/badge/Splunk-1A1A1A?style=flat-square&logo=splunk&logoColor=00E676&labelColor=0D0D0D)
-![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-1A1A1A?style=flat-square&labelColor=0D0D0D)
-![OPNsense](https://img.shields.io/badge/OPNsense-1A1A1A?style=flat-square&logo=opnsense&logoColor=00E676&labelColor=0D0D0D)
-![Wireshark](https://img.shields.io/badge/Wireshark-1A1A1A?style=flat-square&logo=wireshark&logoColor=00E676&labelColor=0D0D0D)
-![ZeroTrust](https://img.shields.io/badge/Zero_Trust-1A1A1A?style=flat-square&labelColor=0D0D0D)
+<a href="https://abdelmoughite.me/systems/secure-devsecops-pipeline">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/system-devsecops-mobile.svg">
+    <img src="./assets/system-devsecops.svg" width="100%" alt="Secure DevSecOps Pipeline: security gates across software delivery.">
+  </picture>
+</a>
 
-**DevSecOps · Cloud**
-![Docker](https://img.shields.io/badge/Docker-1A1A1A?style=flat-square&logo=docker&logoColor=00E676&labelColor=0D0D0D)
-![K8s](https://img.shields.io/badge/Kubernetes-1A1A1A?style=flat-square&logo=kubernetes&logoColor=00E676&labelColor=0D0D0D)
-![Jenkins](https://img.shields.io/badge/Jenkins-1A1A1A?style=flat-square&logo=jenkins&logoColor=00E676&labelColor=0D0D0D)
-![Vault](https://img.shields.io/badge/HashiCorp_Vault-1A1A1A?style=flat-square&logo=hashicorp&logoColor=00E676&labelColor=0D0D0D)
-![SonarQube](https://img.shields.io/badge/SonarQube-1A1A1A?style=flat-square&logo=sonarqubeserver&logoColor=00E676&labelColor=0D0D0D)
-![AWS](https://img.shields.io/badge/AWS-1A1A1A?style=flat-square&labelColor=0D0D0D)
+<a href="https://abdelmoughite.me/systems/session-fortress">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/system-session-fortress-mobile.svg">
+    <img src="./assets/system-session-fortress.svg" width="100%" alt="Session Fortress: authentication and session security in Flask.">
+  </picture>
+</a>
 
-**Code · Data**
-![Python](https://img.shields.io/badge/Python-1A1A1A?style=flat-square&logo=python&logoColor=00E676&labelColor=0D0D0D)
-![C](https://img.shields.io/badge/C-1A1A1A?style=flat-square&logo=c&logoColor=00E676&labelColor=0D0D0D)
-![TS](https://img.shields.io/badge/TypeScript-1A1A1A?style=flat-square&logo=typescript&logoColor=00E676&labelColor=0D0D0D)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1A1A1A?style=flat-square&logo=postgresql&logoColor=00E676&labelColor=0D0D0D)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-1A1A1A?style=flat-square&logo=influxdb&logoColor=00E676&labelColor=0D0D0D)
-![Hadoop](https://img.shields.io/badge/Hadoop-1A1A1A?style=flat-square&logo=apachehadoop&logoColor=00E676&labelColor=0D0D0D)
+<a href="https://abdelmoughite.me/#lab-ai-alert-triage">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/system-alert-triage-mobile.svg">
+    <img src="./assets/system-alert-triage.svg" width="100%" alt="AI-assisted alert triage: a language model helps, fixed rules decide.">
+  </picture>
+</a>
 
----
+<br><br>
 
-### `> ls -la ./repos`
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/section-notes-mobile.svg">
+  <img src="./assets/section-notes.svg" width="100%" alt="02 / Field notes">
+</picture>
 
-```text
-drwxr-xr-x  ics-cyberrange-risk   PowerGrid cyber-range · IT/OT segmentation · OPC UA PKI governance
-drwxr-xr-x  voip-sip-cyberrange   SIP/VoIP attack monitoring & mitigation lab
-drwxr-xr-x  ot-anomaly-baseline   syntactic vs. semantic-drift detection on OT traffic
-drwxr-xr-x  integrity-overlay     peer-verification overlay, pre-distributed keys
-```
+| Note | Title |
+| :-- | :-- |
+| `FN/026` | [Trusted Fleet, part 4: a board that refuses old firmware](https://abdelmoughite.me/field-notes/trusted-fleet-device-verification) |
+| `FN/025` | [Trusted Fleet, part 3: checking the commit before signing it](https://abdelmoughite.me/field-notes/trusted-fleet-source-integrity) |
+| `FN/024` | [Trusted Fleet, part 2: who can use the signing key?](https://abdelmoughite.me/field-notes/trusted-fleet-signing-key) |
+| `FN/023` | [Trusted Fleet, part 1: guardrails before anything else](https://abdelmoughite.me/field-notes/trusted-fleet-guardrails) |
+| `FN/001` | [Zero Trust for industrial remote maintenance](https://abdelmoughite.me/field-notes/zero-trust-ot) |
 
----
+<br>
 
-<div align="center">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/section-domains-mobile.svg">
+  <img src="./assets/section-domains.svg" width="100%" alt="03 / Engineering domains">
+</picture>
 
-<!-- ░░ STATS ░░ -->
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abdoun1m&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=00E676&icon_color=00E676&text_color=A0A0A0&ring_color=00E676" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdoun1m&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=00E676&text_color=A0A0A0&langs_count=8" alt="langs" />
+| Domain | Tools and standards |
+| :-- | :-- |
+| **Industrial security** | `OPC UA` `Purdue Model` `IEC 62443` `OPNsense` `Open vSwitch` |
+| **Cloud and supply chain** | `AWS Organizations` `SCP` `RCP` `IAM` `KMS` `CodeBuild` `CloudTrail` |
+| **Detection and SecOps** | `Splunk` `Nozomi Guardian` `NetFlow` `MITRE ATT&CK for ICS` `n8n` `Ollama` |
+| **Identity and trust** | `Vault PKI` `X.509` `mTLS` `JWT` `Kerberos` `Ranger KMS` |
+| **Platform and DevSecOps** | `Jenkins` `Docker` `Kubernetes` `SAST` `SCA` `Secret scanning` |
 
-<br/>
+<br>
 
-<img src="https://streak-stats.demolab.com?user=Abdoun1m&hide_border=true&background=0D0D0D&stroke=00E676&ring=00E676&fire=00E676&currStreakLabel=00E676&sideLabels=A0A0A0&dates=505050&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/section-credentials-mobile.svg">
+  <img src="./assets/section-credentials.svg" width="100%" alt="04 / Education and credentials">
+</picture>
 
-</div>
-
----
-
-<div align="center">
-
-<!-- ░░ SNAKE (needs the snake GitHub Action — see note) ░░ -->
-<img src="https://raw.githubusercontent.com/Abdoun1m/Abdoun1m/output/snake-dark.svg" alt="snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-`certs:  Security+  ·  AWS Solutions Architect  ·  AWS Cloud Practitioner  ·  AWS Cloud Security`
-
-<sub>founder · debater · building defensible depth where IT meets the plant floor.</sub>
-
-</div>
+| | |
+| :-- | :-- |
+| **IMT Nord Europe** | Mastère Spécialisé, cybersecurity engineering, 2026–2027 |
+| **ENSA El Jadida** | Diplôme d'ingénieur d'État, cybersecurity and digital trust, 2021–2026 |
+| **AWS** | [Solutions Architect – Associate](https://www.credly.com/badges/d837a7d4-9540-4241-b667-bff178ce26c5), [Cloud Practitioner](https://www.credly.com/badges/0d62fb3b-3f73-487b-9ad1-f555f3d66623) |
+| **CompTIA** | [Security+](https://www.credly.com/badges/a769c35c-fbf9-4fe1-ad2e-aae9d10380b4/public_url) |
+| **Stormshield** | [Certified Network Administrator (CSNA)](https://abdelmoughite.me/certificates/naoumi-stormshield-csna.pdf) |
+| **Languages** | Arabic (native), French (C1), English (C1) |
